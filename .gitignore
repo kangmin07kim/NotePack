@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.vscode/
+.idea/
+photos/
+*.pdf
+!docs/example.pdf
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
